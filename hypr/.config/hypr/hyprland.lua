@@ -286,8 +286,8 @@ hl.window_rule({
 	name  = "neofetch-splash",
 	match = { title = "^(NeoFetchSplash)$" },
 	float = true,
-	size  = { "800", "300" },
-	move  = { "monitor_w*0.5-400", "monitor_h*0.5-150" },
+	size  = { "640", "240" },
+	move  = { "monitor_w*0.5-320", "monitor_h*0.5-120" },
 })
 
 -- Ignore maximize requests from all apps
