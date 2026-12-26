@@ -1,0 +1,47 @@
+* {
+  font-size: 16px;
+  color: rgba(211, 198, 170, 0.6);
+  border: none;
+}
+
+window {
+  background-color: transparent;
+}
+
+#outer-box {
+  padding: 10px;
+  border-radius: 10px;
+  border: 2px solid rgba(219, 188, 127, 0.6);
+  background-color: rgba(0, 0, 0, 0.6);
+}
+
+#inner-box {
+  margin-top: 10px;
+  gap: 10px;
+}
+
+#entry {
+  padding-left: 10px;
+}
+
+#input {
+  border: none;
+  background-color: transparent;
+  outline: none !important;
+}
+
+#input:focus {
+  outline: none !important;
+  border: none !important;
+}
+
+#entry:hover,
+#entry:selected {
+  background-color: #dbbc7f;
+  border-radius: 4px;
+}
+
+#entry:hover #text,
+#entry:selected #text {
+  color: #475258;
+}
