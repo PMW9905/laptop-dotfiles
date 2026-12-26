@@ -3,16 +3,19 @@
 	"position": "top",
 	"height": 20,
 	"spacing": 0,
-	"modules-left": [
-		"hyprland/workspaces"
-	],
-	"modules-center": [
-		"clock#time"
-	],
-	"modules-right": [
-		"clock#date",
-		"pulseaudio"
-	],
+
+	"modules-left": ["hyprland/workspaces"],
+	"modules-center": ["clock#time"],
+	"modules-right": ["clock#date", "battery", "pulseaudio"],
+
+	"hyprland/workspaces": {
+		"format": "{icon}",
+		"format-icons": {
+			"active": "●",
+			"default": "○",
+			"urgent": "○"
+		}
+	},
 	"clock#time": {
 		"format": "{:%I:%M}",
 		"tooltip": false
@@ -21,15 +24,15 @@
 		"format": "{:%Y-%m-%d}",
 		"tooltip": false
 	},
-	"pulseaudio": {
-		"format": "{volume}%"
+	"battery": {
+		"format": "{icon}  {capacity}%",
+		"format-icons": ["\uf244", "\uf243", "\uf242", "\uf241", "\uf240"]
 	},
-	"hyprland/workspaces": {
-		"format": "{icon}",
+	"pulseaudio": {
+		"format": "{icon}  {volume}%",
+		"format-muted": "\udb81\udd81 {volume}%",
 		"format-icons": {
-			"active": "●",
-			"default": "○",
-			"urgent": "○"
+			"default": ["\uf026", "\uf027", "\uf028"]
 		}
 	}
 }
