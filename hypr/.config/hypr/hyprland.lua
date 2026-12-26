@@ -22,8 +22,9 @@ local menu     = "wofi --show drun --width 400 --height 300"
 ---------------
 -- exec-once equivalents: wrap in hl.on("hyprland.start", ...) so they run only once at boot
 hl.on("hyprland.start", function()
+	hl.exec_cmd("hyprlock")
+	hl.exec_cmd("hypridle")
 	hl.exec_cmd("hyprpaper &")
-	-- hl.exec_cmd("hyprlock &")
 	hl.exec_cmd("waybar &")
 	hl.exec_cmd(terminal .. " --hold -T NeoFetchSplash fastfetch")
 end)
