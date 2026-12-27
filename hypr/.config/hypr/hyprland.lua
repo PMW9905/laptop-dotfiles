@@ -189,6 +189,7 @@ hl.config({
 
 		touchpad     = {
 			natural_scroll = true,
+			scroll_factor = .5,
 		},
 
 		repeat_rate  = 50,
