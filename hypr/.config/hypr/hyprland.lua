@@ -22,8 +22,9 @@ local menu     = "wofi --show drun --width 400 --height 300"
 ---------------
 -- exec-once equivalents: wrap in hl.on("hyprland.start", ...) so they run only once at boot
 hl.on("hyprland.start", function()
+	hl.exec_cmd("hyprpaper")
 	hl.exec_cmd("hypridle")
-	hl.exec_cmd("hyprlock --immediate-render --no-fade-in; hyprpaper & waybar & " .. terminal .. " --hold -T NeoFetchSplash fastfetch")
+	hl.exec_cmd("hyprlock --immediate-render --no-fade-in; waybar & " .. terminal .. " --hold -T NeoFetchSplash fastfetch")
 end)
 ------------------------
 -- ENVIRONMENT VARIABLES
@@ -190,6 +191,7 @@ hl.config({
 		touchpad     = {
 			natural_scroll = true,
 			scroll_factor = .5,
+			disable_while_typing = false,
 		},
 
 		repeat_rate  = 50,
